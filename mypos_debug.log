@@ -1,0 +1,38 @@
+Array
+(
+    [fields] => Array
+        (
+            [IPCmethod] => IPCPurchase
+            [IPCVersion] => 1.4
+            [IPCLanguage] => EN
+            [SID] => 1013038
+            [walletnumber] => 40940970417
+            [Amount] => 42.00
+            [Currency] => EUR
+            [OrderID] => order_6801f4d971114
+            [URL_OK] => https://zorb.gleede.ru/thank-you
+            [URL_Cancel] => https://zorb.gleede.ru/booking-cancelled
+            [URL_Notify] => https://zorb.gleede.ru/payment-notify
+            [CardTokenRequest] => 0
+            [KeyIndex] => 3
+            [PaymentParametersRequired] => 1
+            [customeremail] => leo@azuaz.com
+            [customerfirstnames] => 123
+            [customerfamilyname] => -
+            [customerphone] => 29535888
+            [customercountry] => LVA
+            [customercity] => Riga
+            [customerzipcode] => 1000
+            [customeraddress] => Zvaigznaja gatve 1
+            [Note] => -
+            [CartItems] => 1
+            [Article_1] => Service Payment
+            [Quantity_1] => 1
+            [Price_1] => 42.00
+            [Currency_1] => EUR
+            [Amount_1] => 42.00
+            [Signature] => mbXHdA4lZOf9DEFSyCZsBKOVsh3/iI9ag5LI3/hO90NJjsbhTq2J+62ZkA7BWqQX52elFQkeD+gbQgwa+VSCCUnFt4lBQG7F8eQx2Ust0Msc4e0hB1APata2A88+b/BKnlT8a12HKr0pJX5lVT9MP8FU1cFFX/HNwBJkdhj334o=
+        )
+
+    [signed_string] => SVBDUHVyY2hhc2UtMS40LUVOLTEwMTMwMzgtNDA5NDA5NzA0MTctNDIuMDAtRVVSLW9yZGVyXzY4MDFmNGQ5NzExMTQtaHR0cHM6Ly96b3JiLmdsZWVkZS5ydS90aGFuay15b3UtaHR0cHM6Ly96b3JiLmdsZWVkZS5ydS9ib29raW5nLWNhbmNlbGxlZC1odHRwczovL3pvcmIuZ2xlZWRlLnJ1L3BheW1lbnQtbm90aWZ5LTAtMy0xLWxlb0BhenVhei5jb20tMTIzLS0tMjk1MzU4ODgtTFZBLVJpZ2EtMTAwMC1admFpZ3puYWphIGdhdHZlIDEtLS0xLVNlcnZpY2UgUGF5bWVudC0xLTQyLjAwLUVVUi00Mi4wMA==
+)
