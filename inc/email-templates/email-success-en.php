@@ -1,0 +1,1 @@
+<h1>Thank you for your booking</h1><p>Your order is confirmed.</p>

@@ -1,0 +1,1 @@
+<h1>Booking created</h1><p>Waiting for payment.</p>

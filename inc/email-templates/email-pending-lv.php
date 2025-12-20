@@ -1,0 +1,1 @@
+<h1>Rezervācija izveidota</h1><p>Gaidām apmaksu.</p>

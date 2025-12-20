@@ -1,0 +1,1 @@
+<h1>Paldies par rezervāciju</h1><p>Jūsu pasūtījums ir apstiprināts.</p>
